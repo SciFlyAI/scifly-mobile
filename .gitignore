@@ -14,3 +14,4 @@ local.properties
 .cxx
 .DS_Store
 .externalNativeBuild
+.git-credentials
